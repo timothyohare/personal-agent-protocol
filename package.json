@@ -32,5 +32,9 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.70.1",
     "vitest": "4.1.12"
+  },
+  "overrides": {
+    "minimatch@^10": "^11.0.8",
+    "qs": "^6.16.1"
   }
 }
