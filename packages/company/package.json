@@ -14,8 +14,8 @@
   "dependencies": {
     "@aws-sdk/client-dynamodb": "3.1141.0",
     "@aws-sdk/lib-dynamodb": "3.1141.0",
-    "@hono/node-server": "2.1.1",
-    "hono": "4.13.9",
+    "@hono/node-server": "^2.1.6",
+    "hono": "4.13.18",
     "jose": "6.2.12",
     "poppy-core": "0.1.0"
   },
